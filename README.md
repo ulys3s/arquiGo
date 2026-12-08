@@ -1,4 +1,14 @@
-# ConstruyeSeguro
+# ConstruyeSeguro 🏗️
+
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-offline-5A0FC8?logo=pwa&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
+
+> *English summary:* web platform (Flask + offline-capable PWA) that helps self-builders in Mexico build safely:
+> automatic floor-plan options, step-by-step construction manuals exported to PDF, educational videos,
+> a marketplace of verified architects and suppliers, and a loan simulator.
 
 ConstruyeSeguro es una plataforma integral para autoconstructores que ofrece generación automática de planos, manuales constructivos interactivos, videos educativos, un marketplace de profesionales y proveedores, y simulación de financiamiento.
 
